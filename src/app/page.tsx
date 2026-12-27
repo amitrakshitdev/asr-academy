@@ -117,7 +117,7 @@ const highlights = [
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen flex-col">
+    <div className="flex min-h-screen flex-col overflow-x-clip">
       <Navbar />
 
       <main className="flex-1">
@@ -144,7 +144,7 @@ export default function Home() {
               "relative z-10 grid items-center gap-10 py-14 md:py-20 lg:grid-cols-12"
             )}
           >
-            <div className="lg:col-span-7">
+            <div className="min-w-0 lg:col-span-7">
               <p className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-[#09202A]/50 px-3.5 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-[#7CC4F0] backdrop-blur-md">
                 <Atom className="h-3.5 w-3.5" />
                 Physics Mentorship · Haripal &amp; Live Online
@@ -200,7 +200,7 @@ export default function Home() {
             </div>
 
             {/* Right Column: Glassmorphic Material Card */}
-            <div className="lg:col-span-5">
+            <div className="min-w-0 lg:col-span-5">
               <div className={theme.surfaces.heroGlassCard}>
                 <div className="flex items-center justify-between gap-3">
                   <span className="inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1 text-xs font-bold text-[#0E2F3D] shadow-sm">
@@ -446,7 +446,7 @@ export default function Home() {
               "grid items-center gap-10 lg:grid-cols-12"
             )}
           >
-            <div className="lg:col-span-5">
+            <div className="min-w-0 lg:col-span-5">
               <div className="rounded-3xl border border-white/15 bg-gradient-to-br from-white/10 to-white/5 p-7 shadow-xl">
                 <div className="flex items-center gap-4">
                   <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-[#2B95D6] font-display text-2xl font-extrabold text-white shadow-md">
@@ -479,7 +479,7 @@ export default function Home() {
               </div>
             </div>
 
-            <div className="lg:col-span-7">
+            <div className="min-w-0 lg:col-span-7">
               <p className={cn(theme.typography.eyebrow, "text-[#7CC4F0]")}>
                 Your Mentor
               </p>
@@ -537,7 +537,7 @@ export default function Home() {
             <div
               className={cn(
                 theme.surfaces.card,
-                "flex flex-col justify-between p-6 sm:p-8"
+                "flex min-w-0 flex-col justify-between p-6 sm:p-8"
               )}
             >
               <div>
@@ -586,7 +586,7 @@ export default function Home() {
             <div
               className={cn(
                 theme.surfaces.card,
-                "flex flex-col justify-between p-6 sm:p-8"
+                "flex min-w-0 flex-col justify-between p-6 sm:p-8"
               )}
             >
               <div>
@@ -654,7 +654,7 @@ export default function Home() {
               "grid items-center gap-10 lg:grid-cols-12"
             )}
           >
-            <div className="lg:col-span-5">
+            <div className="min-w-0 lg:col-span-5">
               <p className={cn(theme.typography.eyebrow, "text-[#2B95D6]")}>
                 Parent Inquiry
               </p>
@@ -682,7 +682,7 @@ export default function Home() {
               </ul>
             </div>
 
-            <div className="lg:col-span-7">
+            <div className="min-w-0 lg:col-span-7">
               <InquiryForm />
             </div>
           </div>
@@ -714,7 +714,7 @@ export default function Home() {
             >
               WhatsApp / Call: +91 8918075974
             </a>
-            <div className="flex gap-4 text-slate-400">
+            <div className="flex flex-wrap gap-4 text-slate-400">
               <a
                 href={GOOGLE_MAPS_URL}
                 target="_blank"
