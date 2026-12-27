@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+:root {
+  --asr-navy: #0e2f3d;
+  --asr-navy-dark: #09202a;
+  --asr-blue: #2b95d6;
+  --asr-blue-dark: #1e78b0;
+  --asr-crimson: #9e1f3f;
+  --asr-cream: #f8f7f4;
+  --asr-surface: #ffffff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--asr-surface);
+  color: var(--asr-navy);
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+}
